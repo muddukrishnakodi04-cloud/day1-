@@ -3,7 +3,7 @@ import sys
 import os
 
 
-class MyWindow(QtWidgets.QMainWindow):
+class MyWindow(QtWidgets.QMainWindow)
 
     def __init__(self, *args, **kwargs):
         super().__init__(*args, **kwargs)
